@@ -1,1 +1,1 @@
-### All your grids are belong to FOGGIE. ###
+Copyright FOGGIE 2023.
